@@ -1,0 +1,20 @@
+# Node
+node_modules/
+.env
+
+# Python
+__pycache__/
+*.pyc
+skinvenv/
+.env
+
+# Arduino/ESP32
+*.elf
+*.bin
+
+# OS
+.DS_Store
+
+augmentation_samples
+
+data
